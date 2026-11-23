@@ -10,6 +10,83 @@ window.SSR_PICKS = {
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/prod/27343fd0-7ba0-4453-bf65-d224313e5748_fixing_v2_diffbir_stage_1.png",
   "u": "https://link.coupang.com/a/iLIII7O6AC"
  },
+ "AHD DVR 4채널": {
+  "pid": "8690584427",
+  "n": "스카이렉스 500만화소 4채널 DVR 녹화기",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/3c71/e6f6cd1d29e845d07bedb39a6944f13da69370bc69e58c3997f6b47a6f8f.jpg",
+  "rc": 104,
+  "u": "https://link.coupang.com/a/iUAvNRWlrM"
+ },
+ "AHD 카메라 500만화소": {
+  "pid": "5341635576",
+  "n": "하이크비전 DS-2CE16H0T-ITPF 500만화소 적외선 불릿 카메라",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/bbc7/c47420d542f3759b2e624ac4c3ce262bb241de50ef75f1e2ead2788e983d.png",
+  "rc": 171,
+  "u": "https://link.coupang.com/a/iUAv5d2wPA"
+ },
+ "CAT6 랜케이블": {
+  "pid": "70018326",
+  "n": "AVIVE CAT.6 UTP 랜케이블 20m",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2018/03/07/16/2/4e9fdc84-8490-4b2e-b2e2-eee7aa4ea80b.jpg",
+  "rc": 20814,
+  "u": "https://link.coupang.com/a/iUAxSgSjtc"
+ },
+ "CCTV 모니터": {
+  "pid": "8391295071",
+  "n": "클라인즈 24인치 IPS 모니터 KXM2400FH75",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/a720/c3a730ab830670bf990184bb3593e8778df1a3238ae114e5c9d3d29dbe64.jpg",
+  "rc": 901,
+  "u": "https://link.coupang.com/a/iUABoK0y1Q"
+ },
+ "CCTV 브라켓": {
+  "pid": "8451703312",
+  "n": "오버뷰 홈캠 만능 브라켓(무타공 설치)",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/advertiser/1782531104407/b72ce92d-8553-4e98-8edc-ff4f354e1477.png",
+  "rc": 1859,
+  "u": "https://link.coupang.com/a/iUAAyDbUXI"
+ },
+ "CCTV 아답터 12V": {
+  "pid": "9769761568",
+  "n": "하늘컴플러스 DC 12V 2A 어댑터",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/ed5d/3070a84f60993ab676f2e706aa3d2b7b1bbedbe0978441a720beca3d3aad.jpg",
+  "rc": 2126,
+  "u": "https://link.coupang.com/a/iUAzmQnvxI"
+ },
+ "CCTV 안내판": {
+  "pid": "8192827541",
+  "n": "CCTV 설치안내 표지판 30x20cm",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/vbkhlfwx/118c6f0b7f3846fda96d060fb6b2600c.jpg",
+  "rc": 152,
+  "u": "https://link.coupang.com/a/iUAq0WGlQO"
+ },
+ "CCTV 자가설치 세트": {
+  "pid": "8430427833",
+  "n": "하이크비전 400만화소 PoE 녹화기 풀세트(카메라 4대)",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/8ca8/5b909876d268504cd231b595db1865c0ffc98e0654ba39d737cb3e42f0b1.jpg",
+  "rc": 75,
+  "u": "https://link.coupang.com/a/iUAvwzvb4e"
+ },
+ "CCTV 전원 영상 일체형 케이블": {
+  "pid": "194016117",
+  "n": "준케이블 CCTV 전원·영상 일체형 케이블 30m",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/ugwjkhnd/f3a352ad68bd40cfb2297fe4e42f1c8a.jpg",
+  "rc": 450,
+  "u": "https://link.coupang.com/a/iUAB5UarMi"
+ },
+ "CCTV 정션박스": {
+  "pid": "8542297411",
+  "n": "이엘 국산 방수 하이박스 150x200x130",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/prod/2ca0b801-7ef3-4d02-bbb0-9f79b737698c_fixing_v2.png",
+  "rc": 229,
+  "u": "https://link.coupang.com/a/iUAAhbtedE"
+ },
+ "CCTV 하드디스크": {
+  "pid": "7631192887",
+  "n": "WD 퍼플 CCTV 전용 하드디스크 3TB",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/stage/manual/39feafd322c1534574373622ee0ed4ffeb556095800224c571100839fef4_1792030092690.png",
+  "rc": 284,
+  "u": "https://link.coupang.com/a/iUAwZGJWMe"
+ },
  "COB LED 스트립": {
   "pid": "9179027540",
   "n": "원그리드 USB COB LED 스트립 5m 잘라쓰는",
@@ -76,6 +153,55 @@ window.SSR_PICKS = {
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/stage/manual/4632616c08e395e6cfb9e7fe100a8f4b046358f45465541c064e9ba5679a_1758867833320.jpg",
   "u": "https://link.coupang.com/a/iLIhsDHRmK"
  },
+ "PoE NVR 4채널": {
+  "pid": "7239143758",
+  "n": "티피링크 VIGI NVR1104H-4P 4채널 PoE+ 녹화기",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/6db5/c10b9be4866094d82f50636bd87668ef82ee4ec70cb11dc0ac1d54e6734f.jpg",
+  "rc": 75,
+  "u": "https://link.coupang.com/a/iUAuYoSGrI"
+ },
+ "PoE NVR 8채널": {
+  "pid": "7279216093",
+  "n": "티피링크 VIGI NVR1008H-8P 8채널 PoE+ 녹화기",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/95d4/d066fb1655a6ae7d0b7626c214ffc5d73b81c7723dbbf3c4f0c3782983ad.jpg",
+  "rc": 17,
+  "u": "https://link.coupang.com/a/iUAvfi9jNY"
+ },
+ "PoE 돔카메라": {
+  "pid": "6793266207",
+  "n": "티피링크 VIGI C440 4MP 풀컬러 PoE 터렛 카메라 2.8mm",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1422650871098591-16af5e4e-62ec-4e84-b11d-923181cd5184.jpg",
+  "rc": 35,
+  "u": "https://link.coupang.com/a/iUAtHUax6y"
+ },
+ "PoE 스위치 4포트": {
+  "pid": "6887878955",
+  "n": "티피링크 TL-SG1005LP 5포트(PoE 4포트) 스위치",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/04/11/18/1/faf0a74b-f942-43c9-964d-324348cdd08f.jpg",
+  "rc": 106,
+  "u": "https://link.coupang.com/a/iUAxiQqeXY"
+ },
+ "PoE 실외 IP카메라": {
+  "pid": "8365157684",
+  "n": "티피링크 VIGI C340 4MP 풀컬러 PoE 불릿 카메라 4mm",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/7f4f/5a4e8acb849e99f2122563a35b06549911190849c16042cc83148078f570.jpg",
+  "rc": 43,
+  "u": "https://link.coupang.com/a/iUAtY7vMqa"
+ },
+ "PoE 인젝터": {
+  "pid": "4933473748",
+  "n": "ipTIME PoE 인젝터 GIGA-S",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/21189357854369-d0d0364a-ecdb-456d-abda-0f51fcf997d0.jpg",
+  "rc": 179,
+  "u": "https://link.coupang.com/a/iUAxAFzwyW"
+ },
+ "RJ45 관통형 커넥터": {
+  "pid": "7951178059",
+  "n": "엠비에프 CAT6 RJ45 관통형 이지 플러그",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/03/11/16/3/25ea223c-bbb0-40e7-903f-c616c1115248.jpg",
+  "rc": 103,
+  "u": "https://link.coupang.com/a/iUAyNoKqyq"
+ },
  "SPC 마루": {
   "pid": "9153875503",
   "n": "HAGOOGI 붙이는 사각 우드 데코타일 강마루",
@@ -93,6 +219,20 @@ window.SSR_PICKS = {
   "n": "APC Easy UPS SRV1KI (1000VA)",
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/b0cd/a68369c60a5f745fad6f76df7bcca940b4dc6e1a14cfa12ac7438e993724.jpg",
   "u": "https://link.coupang.com/a/iLI1nSI2OO"
+ },
+ "USB 연장 케이블 5m": {
+  "pid": "8640480949",
+  "n": "코드웨이 USB 2.0 연장 케이블 5m",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/03/26/9/6/d015a74d-e836-47ad-a6bf-9deb33608c3d.png",
+  "rc": 2392,
+  "u": "https://link.coupang.com/a/iUAzEhRc7w"
+ },
+ "UTP 랜케이블 305m": {
+  "pid": "4549114736",
+  "n": "케이블메이트 CAT.6 UTP 박스형 랜케이블 305m",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/10/28/16/4/741e6bca-afd5-4ebb-b8d6-3aae0157f36c.jpg",
+  "rc": 274,
+  "u": "https://link.coupang.com/a/iUAywfq3iK"
  },
  "가구 다리 철물": {
   "pid": "9126924405",
@@ -131,6 +271,13 @@ window.SSR_PICKS = {
   "n": "자연정원 결로방지 페인트, 화이트, 5kg",
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2161597240593208-471e7638-1ce6-4fb6-a3bc-1a1e7ced8cfc.jpg",
   "u": "https://link.coupang.com/a/iLH7aS24dw"
+ },
+ "고내구성 마이크로SD": {
+  "pid": "222532707",
+  "n": "샌디스크 High Endurance 마이크로SD 128GB",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d217/ae7f11e593f5d4978317734c78e93f4ff8e3ddeae199521df10a7590bc2e.jpg",
+  "rc": 7906,
+  "u": "https://link.coupang.com/a/iUAwGHVDsy"
  },
  "고무 주차 스토퍼": {
   "pid": "9618077095",
@@ -203,6 +350,13 @@ window.SSR_PICKS = {
   "n": "오공 페인트 도색 스프레이 락카, 316백색, 420ml",
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2323/918459583801101da13edd32935c86ac7d0e0a5e71c3ef113a9683ccada8.jpg",
   "u": "https://link.coupang.com/a/iLIOEQo1xQ"
+ },
+ "랜테스터기": {
+  "pid": "8371224669",
+  "n": "인네트워크 분리형 랜케이블 테스터기 IN-468W",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/c6e9/cf95694a0747734c8914598499ddc8345281eee53b9b44e98d22c18abc51.jpg",
+  "rc": 400,
+  "u": "https://link.coupang.com/a/iUAy5s9MUS"
  },
  "랜툴 압착기": {
   "pid": "256473792",
@@ -346,6 +500,13 @@ window.SSR_PICKS = {
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/b4d7/90f13feb1dcf773804ffe017be177b5d85452c5f67bff8fb0616ca3f25c5.jpg",
   "rc": 7106,
   "u": "https://link.coupang.com/a/iLHDZ1lMHs"
+ },
+ "배터리 무선 CCTV": {
+  "pid": "8686130486",
+  "n": "티피링크 Tapo C410 2K 배터리형 실외 카메라",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/22492107020107-e4dc33d6-89be-4346-bda4-2c5410d837e1.jpg",
+  "rc": 84,
+  "u": "https://link.coupang.com/a/iUAtqAM6ma"
  },
  "벨트 차단봉": {
   "pid": "6631347842",
@@ -497,12 +658,26 @@ window.SSR_PICKS = {
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/b694/a9905604385b837c41be8351e0960d2aa642d41466c62ae4930a1ace8252.jpg",
   "u": "https://link.coupang.com/a/iLIz4u9HCC"
  },
+ "실내 와이파이 CCTV": {
+  "pid": "7675548875",
+  "n": "티피링크 Tapo C210 2K 회전형 실내 카메라",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1763070522583045-0a208164-b0b5-4928-afe5-d7897fe052bc.jpg",
+  "rc": 17686,
+  "u": "https://link.coupang.com/a/iUAsSC3NfM"
+ },
  "실리콘건 헤라 세트": {
   "pid": "9153673471",
   "n": "월드크린 실리콘 나이프건 + 고무헤라 세트",
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/c0fvetrz/a2497d3042e44a829874e768b99bf61c.jpg",
   "rc": 1669,
   "u": "https://link.coupang.com/a/iLHorTBwdw"
+ },
+ "실외 와이파이 CCTV": {
+  "pid": "7504161723",
+  "n": "티피링크 Tapo C520WS 4MP 회전형 실외 카메라",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/552773472779283-ae141622-24eb-4eec-9548-0f0c6c4540a9.jpg",
+  "rc": 1559,
+  "u": "https://link.coupang.com/a/iUAs9dKXUO"
  },
  "싱크대 손잡이": {
   "pid": "9225186767",
@@ -636,6 +811,13 @@ window.SSR_PICKS = {
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/rlwjpbzk/1e64dae428724c0997a8e767ce09a159.jpg",
   "rc": 480,
   "u": "https://link.coupang.com/a/iLHFkUfRxk"
+ },
+ "자기융착 테이프": {
+  "pid": "7503843125",
+  "n": "스코라 자기융착 실리콘 테이프 25mm",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/4e7f/7ec52f1c4af4d555c4352b35ad8328658aa0803c34c4d3c087a567ec7d5b.jpg",
+  "rc": 2512,
+  "u": "https://link.coupang.com/a/iUAA6Xhg5c"
  },
  "자동 도어바텀": {
   "pid": "9821475428",
@@ -806,6 +988,13 @@ window.SSR_PICKS = {
   "n": "이고다 슬림라인 휘어지고 잘라쓰는 케이블 정리",
   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/kefghsbt/a91625544d6c465c9812aaca3f74fef2.png",
   "u": "https://link.coupang.com/a/iLIoj3IsCW"
+ },
+ "케이블 클램프 새들": {
+  "pid": "9487306813",
+  "n": "OON 케이블 클램프 새들 50개+나사 세트",
+  "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1479340976597372-6d9ea188-a681-4754-866f-39dab7a67cb7.jpg",
+  "rc": 250,
+  "u": "https://link.coupang.com/a/iUAAPPlhv2"
  },
  "코너가드": {
   "pid": "8751127246",

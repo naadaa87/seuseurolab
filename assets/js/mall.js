@@ -44,6 +44,8 @@
     display: '<path d="M4 3v18M20 3v18M4 8h16M4 14h16M4 20h16"/><path d="M7 5.5h3M14 11h4M8 17h2"/>',
     shop: '<path d="M3 9 5 4h14l2 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v9h14v-9"/><path d="M10 21v-5h4v5"/>',
     safety: '<path d="M12 3 4 6v6c0 4.4 3.4 8.2 8 9 4.6-.8 8-4.6 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+    cctv: '<path d="M3 6h3"/><path d="M4.5 6v5"/><path d="M4.5 9.5 8 9"/><path d="m8 6.5 11-2.2a1 1 0 0 1 1.2.8l.8 4a1 1 0 0 1-.8 1.2L9.2 12.5a1 1 0 0 1-1.2-.8L7.2 7.7a1 1 0 0 1 .8-1.2z"/><path d="m14 11.6 1 4.4h3"/><circle cx="17.3" cy="7.2" r=".6"/>',
+    guide: '<path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/><path d="M8 14h8M8 17.5h5"/>',
     supply: '<circle cx="10" cy="11" r="7"/><circle cx="10" cy="11" r="2.5"/><path d="M10 18h11"/>'
   };
   function icon(cat) { return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + (IC[cat] || IC.supply) + '</svg>'; }
@@ -54,6 +56,7 @@
     '장판': ['장판', '데코타일', '바닥'], '바닥': ['바닥', '데코타일', '장판', '마루'], '마루': ['마루', '바닥'],
     '방음': ['흡음', '차음', '방음'], '소음': ['흡음', '차음', '방음'], '간판': ['사인', '간판'], '블라인드': ['롤스크린', '블라인드'],
     '커튼': ['커튼', '암막'], '선반': ['진열', '선반', '앵글'], '진열대': ['진열', '앵글', '콤비락'], 'cctv': ['카메라', 'cctv'], '카메라': ['카메라'],
+    '씨씨티비': ['cctv', '카메라'], '감시카메라': ['cctv', '카메라'], '홈캠': ['카메라'], '녹화기': ['녹화기'], 'nvr': ['녹화기', 'nvr'], 'dvr': ['녹화기', 'dvr'], '랜선': ['랜'], '랜케이블': ['랜'], 'poe': ['poe'],
     '조명': ['조명', 'led', '레일', '전구'], '전등': ['조명', '전구', 'led'], '줄눈': ['줄눈'], '곰팡이': ['실리콘', '곰팡이'],
     '시트지': ['시트', '필름'], '필름': ['필름', '시트'], '타일': ['타일'], '공구': ['공구'], '철거': ['철거', '제거', '마대'],
     '원상복구': ['원상복구', '제거', '보수', '퍼티'], '보수': ['보수', '퍼티', '핸디코트'], '단열': ['단열'], '결로': ['결로', '단열'],
@@ -77,6 +80,7 @@
     ['space', '창·방음', ['window', 'acoustic']],
     ['display', '진열·사인', ['display', 'sign']],
     ['ops', '운영·안전', ['security', 'open']],
+    ['cctv', 'CCTV', ['cctv-wifi', 'cctv-poe', 'cctv-replace']],
     ['base', '공구·원상복구', ['starter', 'restore']]
   ];
   var groupOf = {}; GROUPS.forEach(function (g) { g[2].forEach(function (s) { groupOf[s] = g; }); });
@@ -168,7 +172,7 @@
   form.addEventListener('submit', function (e) { e.preventDefault(); var v = input.value.trim(); if (!v) { input.focus(); return; } choose({ kind: 'all', val: v }); input.blur(); });
 
   /* 추천 검색어 */
-  var TAGS = ['데코타일', '템바보드', '페인트', '실리콘', '레일조명', '간접조명', '흡음', '타공판', '인테리어 필름', '도어락', '원상복구'];
+  var TAGS = ['데코타일', '템바보드', '페인트', '실리콘', '레일조명', '간접조명', '흡음', '타공판', '인테리어 필름', 'CCTV', '도어락', '원상복구'];
   var tagBox = $('#msTags');
   tagBox.insertAdjacentHTML('beforeend', TAGS.filter(function (t) { var r = search(t); return r.prods.length || r.kits.length; }).map(function (t) { return '<button type="button" data-term="' + esc(t) + '">' + esc(t) + '</button>'; }).join(''));
   tagBox.addEventListener('click', function (e) { var b = e.target.closest('[data-term]'); if (!b) return; input.value = b.getAttribute('data-term'); choose({ kind: 'all', val: input.value }); });
@@ -178,7 +182,7 @@
   rail.innerHTML = M.cats.map(function (c) {
     var n = M.products.filter(function (p) { return p.cat === c[0]; }).length;
     return '<button type="button" class="cat-tile" data-cat="' + c[0] + '">' + icon(c[0]) + '<span class="ct-nm">' + esc(c[1]) + '</span><span class="ct-n">' + n + '</span></button>';
-  }).join('');
+  }).join('') + '<a class="cat-tile cat-guide" href="cctv">' + icon('guide') + '<span class="ct-nm">CCTV 설치 가이드</span><span class="ct-n" aria-hidden="true">&nbsp;</span></a>';
   rail.addEventListener('click', function (e) { var b = e.target.closest('[data-cat]'); if (!b) return; input.value = ''; applyShop({ cat: b.getAttribute('data-cat'), text: '' }); goTo('products'); });
 
   /* ---------- 키트 ---------- */

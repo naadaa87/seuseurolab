@@ -2,7 +2,8 @@
    평소에는 관리자 화면(/admin)에서 등록한 링크가 데이터베이스(D1)에서 불러와집니다.
    데이터베이스를 쓰지 않거나 백업이 필요하면, 관리자 화면의 '링크 파일 내보내기'로 받은 내용을 이 파일에 붙여 넣으세요.
    형식: "판매처:검색어": "제휴 링크"  예) "coupang:비접착식 데코타일": "https://link.coupang.com/a/xxxxx"
-   2026-11-15 쿠팡 파트너스(AF4149963) 간편 링크로 생성 · 스스로몰 검색어 160개 + 자료실(총정리·도구·자재) 검색어 257개 */
+   2026-11-15 쿠팡 파트너스(AF4149963) 간편 링크로 생성 · 스스로몰 검색어 160개 + 자료실(총정리·도구·자재) 검색어 257개
+   2026-11-23 CCTV 품목 검색어 27개 추가 */
 window.SSR_AFF_STATIC = {
   "coupang:올파 커터칼 대형": "https://link.coupang.com/a/iHw5IwZ8QC",
   "coupang:그린 레이저 수평기": "https://link.coupang.com/a/iHw5UUxuy4",
@@ -420,5 +421,32 @@ window.SSR_AFF_STATIC = {
   "coupang:다짐기": "https://link.coupang.com/a/iHBol4gSse",
   "coupang:가정용 재봉기": "https://link.coupang.com/a/iHBoytzloi",
   "coupang:고압세척기": "https://link.coupang.com/a/iHBoIXSmn6",
-  "coupang:공구도서관 대여": "https://link.coupang.com/a/iHBoPebCkm"
+  "coupang:공구도서관 대여": "https://link.coupang.com/a/iHBoPebCkm",
+  "coupang:실내 와이파이 CCTV": "https://link.coupang.com/a/iUAG2HKGbs",
+  "coupang:실외 와이파이 CCTV": "https://link.coupang.com/a/iUAHDfh9wa",
+  "coupang:배터리 무선 CCTV": "https://link.coupang.com/a/iUAHNedN1g",
+  "coupang:PoE 돔카메라": "https://link.coupang.com/a/iUAHV36e1A",
+  "coupang:PoE 실외 IP카메라": "https://link.coupang.com/a/iUAH47hda8",
+  "coupang:PoE NVR 4채널": "https://link.coupang.com/a/iUAIevbK6C",
+  "coupang:PoE NVR 8채널": "https://link.coupang.com/a/iUAInLV0ge",
+  "coupang:CCTV 자가설치 세트": "https://link.coupang.com/a/iUAIwZkw56",
+  "coupang:AHD DVR 4채널": "https://link.coupang.com/a/iUAIGbAFpI",
+  "coupang:AHD 카메라 500만화소": "https://link.coupang.com/a/iUAIPFuxK8",
+  "coupang:고내구성 마이크로SD": "https://link.coupang.com/a/iUAJhmK6JE",
+  "coupang:CCTV 하드디스크": "https://link.coupang.com/a/iUAJqtFtxQ",
+  "coupang:PoE 스위치 4포트": "https://link.coupang.com/a/iUAJzIjg7M",
+  "coupang:PoE 인젝터": "https://link.coupang.com/a/iUAJI17HJk",
+  "coupang:CAT6 랜케이블": "https://link.coupang.com/a/iUAJR8fxpk",
+  "coupang:UTP 랜케이블 305m": "https://link.coupang.com/a/iUAJ1B6NMX",
+  "coupang:RJ45 관통형 커넥터": "https://link.coupang.com/a/iUAKauFJUi",
+  "coupang:랜테스터기": "https://link.coupang.com/a/iUAKjMTrXg",
+  "coupang:CCTV 아답터 12V": "https://link.coupang.com/a/iUAKtxkj6q",
+  "coupang:USB 연장 케이블 5m": "https://link.coupang.com/a/iUAKXZmw9Y",
+  "coupang:CCTV 정션박스": "https://link.coupang.com/a/iUAK7pGu2m",
+  "coupang:CCTV 브라켓": "https://link.coupang.com/a/iUALgxia28",
+  "coupang:케이블 클램프 새들": "https://link.coupang.com/a/iUALpG0Mto",
+  "coupang:자기융착 테이프": "https://link.coupang.com/a/iUALyT4eWa",
+  "coupang:CCTV 모니터": "https://link.coupang.com/a/iUALIgiWLQ",
+  "coupang:CCTV 전원 영상 일체형 케이블": "https://link.coupang.com/a/iUALRw6Fau",
+  "coupang:CCTV 안내판": "https://link.coupang.com/a/iUAL1uu4l2"
 };
