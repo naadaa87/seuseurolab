@@ -13,3 +13,16 @@
   X-Robots-Tag: noindex, nofollow
 /docs/*
   X-Robots-Tag: noindex
+/tools/*
+  X-Robots-Tag: noindex
+/README.md
+  X-Robots-Tag: noindex
+/schema.sql
+  X-Robots-Tag: noindex
+/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/sitemap.xml
+  Cache-Control: public, max-age=3600

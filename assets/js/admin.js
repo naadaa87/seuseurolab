@@ -176,4 +176,18 @@
   });
 
   loadLinks(); if (key()) checkKey(); else $('#admState').textContent = '관리 키를 입력하세요.';
+
+  /* ---------- 검색 등록 (IndexNow) ---------- */
+  var seoBtn = $('#seoPing');
+  if (seoBtn) seoBtn.addEventListener('click', function () {
+    var urls = $('#seoUrls').value.split(/\s+/).map(function (x) { return x.trim(); }).filter(Boolean);
+    var out = $('#seoLog'); out.hidden = false; out.textContent = '보내는 중…'; seoBtn.disabled = true;
+    api('/api/indexnow', { method: 'POST', body: JSON.stringify({ urls: urls }) }).then(function (j) {
+      if (j._status === 403) { out.textContent = '관리 키를 먼저 확인하세요.'; return; }
+      var lines = ['주소 ' + (j.count || 0) + '개'];
+      (j.results || []).forEach(function (r) { lines.push((r.name === 'naver' ? '네이버' : 'IndexNow') + ': ' + (r.ok ? '접수됨' : '실패') + ' (HTTP ' + r.status + ')' + (r.ok || !r.body ? '' : ' ' + r.body)); });
+      if (j.error) lines.push('오류: ' + j.error);
+      out.textContent = lines.join('\n');
+    }).catch(function () { out.textContent = '서버에 연결하지 못했습니다.'; }).then(function () { seoBtn.disabled = false; });
+  });
 })();

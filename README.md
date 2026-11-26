@@ -150,6 +150,27 @@ GitHub에서 파일을 열어 연필 아이콘으로 수정 → Commit 하면 Cl
 - 수집 방식: 쿠키를 쓰지 않고 IP 주소도 저장하지 않습니다. 같은 날 중복 방문만 걸러 내는 일별 익명 값을 쓰고, 그 값을 만드는 무작위 값은 이틀 뒤 지웁니다. 검색 로봇과 추적 거부(Do Not Track·GPC)를 켠 브라우저는 세지 않습니다. 기록은 약 13개월 보관합니다.
 - 표는 함수가 처음 호출될 때 자동으로 만들어지므로 D1 콘솔에서 따로 실행할 것은 없습니다(`schema.sql`에 구조를 적어 두었습니다).
 
+## 3-3. 검색 노출 (SEO·GEO·AEO)
+
+검색엔진(네이버·구글·다음·Bing)과 AI 답변 엔진(ChatGPT·Claude·Perplexity 등)이 사이트를 잘 읽도록 해 둔 것과, 글을 더하거나 고칠 때 할 일입니다.
+
+| 파일 | 하는 일 |
+|---|---|
+| `note-*.html`, `notes.html` | 셀프시공 노트 13편과 목록. 답을 먼저 쓰고(핵심 답) 근거·순서·자주 묻는 질문을 붙인 글 |
+| `tools/seo/notes_data.py` | 노트 원고. 글을 고치거나 새 글을 넣는 곳 |
+| `tools/seo/build.py` | 노트 페이지, `rss.xml`, `sitemap.xml`(최종 수정일 포함), `llms.txt`를 만듭니다. `--og`를 붙이면 노트 공유 이미지도 다시 그립니다 |
+| `tools/seo/meta.py` | 페이지 제목·설명, 페이지 끝 자주 묻는 질문, 구조화 데이터(FAQPage·Service·HowTo·운영 주체)를 넣습니다 |
+| `tools/seo/prerender.js` | 자료실·스스로몰처럼 스크립트로 그리는 목록을 HTML 안에 미리 넣어, 스크립트를 읽지 못하는 검색 로봇도 내용을 보게 합니다 |
+| `robots.txt` | 검색·AI 로봇 모두 허용. 관리 화면·API·내부 폴더만 제외 |
+| `bafb4c7d…241.txt`, `functions/api/indexnow.js` | IndexNow 키 파일과 전송 함수. 관리 화면 → **검색 등록** 탭에서 버튼으로 보냅니다 |
+
+글을 고친 뒤 순서: `python3 tools/seo/meta.py` → `NODE_PATH=$(npm root -g) node tools/seo/prerender.js`(자료를 바꿨을 때만) → `python3 tools/seo/build.py` → 커밋·푸시 → 배포가 끝나면 관리 화면 **검색 등록**에서 바뀐 주소를 보냅니다.
+
+처음 한 번만 할 일:
+- **네이버 서치어드바이저**: 사이트 소유 확인은 되어 있습니다. 요청 → 사이트맵 제출에 `https://seuseurolab.com/sitemap.xml`, RSS 제출에 `https://seuseurolab.com/rss.xml`을 넣습니다.
+- **구글 Search Console**: Sitemaps에 `sitemap.xml`을 제출합니다. 구글은 IndexNow를 쓰지 않으므로 사이트맵의 최종 수정일을 보고 다시 읽어 갑니다.
+- **Cloudflare**: AI 크롤러 차단(Block AI bots / AI Crawl Control)을 켜 두면 AI 답변 엔진에 노출되지 않습니다. 끄거나 허용으로 둡니다.
+
 ---
 
 ## 4. 배포 후 꼭 바꿀 것

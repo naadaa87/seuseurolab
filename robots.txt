@@ -1,7 +1,25 @@
+# 스스로연구소 — 검색엔진과 AI 검색·답변 엔진 모두 환영합니다.
+# 관리 화면, API, 내부 문서·도구 폴더만 제외합니다.
 User-agent: *
+User-agent: Yeti
+User-agent: Daumoa
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
 Allow: /
 Disallow: /api/
 Disallow: /admin
 Disallow: /cdn-cgi/
+Disallow: /docs/
+Disallow: /tools/
 
 Sitemap: https://seuseurolab.com/sitemap.xml
+Sitemap: https://seuseurolab.com/rss.xml
