@@ -928,3 +928,12 @@ body.bl-open { overflow: hidden; }
 .home-notes li a:hover strong { color: var(--orange-dark); }
 .home-notes .more { margin: 22px 0 0; }
 @media (max-width: 900px) { .home-notes ul { grid-template-columns: minmax(0, 1fr); } }
+
+/* 홈 · 스스로하우스 소개 */
+.home-house { background: linear-gradient(180deg, #fff, #FBF7F0); }
+.hh-eyebrow { color: var(--orange-dark) !important; font-weight: 700; font-size: .9rem !important; margin-bottom: 8px !important; }
+.house-mini { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.house-mini a { display: block; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #fff; transition: border-color .15s, transform .15s; }
+.house-mini a:hover { border-color: var(--orange); transform: translateY(-2px); }
+.house-mini img { width: 100%; height: auto; background: #FBF7F0; }
+.house-mini span { display: block; padding: 10px 14px; font-weight: 600; color: var(--navy); font-size: .95rem; }

@@ -112,7 +112,7 @@ def head(title, desc, url, og, kw=None, typ='website', extra=''):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=20261127">
+<link rel="stylesheet" href="assets/css/style.css?v=20261129">
 <link rel="stylesheet" href="assets/css/notes.css?v={V}">
 {extra}
 </head>
@@ -329,7 +329,7 @@ def rss():
 
 # ───────── 사이트맵
 ORDER = ['index', 'diagnosis', 'sigongso', 'wonsang', 'changup', 'gonggan', 'estimate', 'guide', 'pricing', 'about', 'contact',
-         'resources', 'notes', 'catalog', 'tools', 'materials', 'stores', 'checklist', 'calc', 'budget', 'mall', 'cctv']
+         'resources', 'notes', 'catalog', 'tools', 'materials', 'stores', 'checklist', 'calc', 'budget', 'mall', 'cctv', 'house']
 
 
 def lastmod(f):
@@ -346,8 +346,9 @@ def sitemap():
     rank = {p: i for i, p in enumerate(ORDER)}
     notes = sorted(p for p in pages if p.startswith('note-'))
     kits = sorted(p for p in pages if p.startswith('kit-'))
-    rest = sorted((p for p in pages if p not in rank and p not in notes and p not in kits))
-    seq = sorted((p for p in pages if p in rank), key=rank.get) + notes + kits + rest
+    houses = sorted(p for p in pages if p.startswith('house-'))
+    rest = sorted((p for p in pages if p not in rank and p not in notes and p not in kits and p not in houses))
+    seq = sorted((p for p in pages if p in rank), key=rank.get) + notes + kits + houses + rest
     rows = []
     for p in seq:
         loc = SITE + '/' if p == 'index' else f'{SITE}/{p}'
@@ -371,6 +372,7 @@ def llms(seq):
     svc = ['index', 'diagnosis', 'sigongso', 'wonsang', 'changup', 'gonggan', 'estimate', 'pricing', 'about', 'contact']
     lib = ['guide', 'resources', 'catalog', 'tools', 'materials', 'stores', 'checklist', 'calc', 'budget', 'cctv']
     shop = ['mall'] + [p for p in seq if p.startswith('kit-')]
+    house = ['house'] + [p for p in seq if p.startswith('house-')]
     notes = ['notes'] + [p for p in seq if p.startswith('note-')]
     return '\n'.join([
         '# 스스로연구소 (SEUSEURO LAB)',
@@ -391,6 +393,8 @@ def llms(seq):
         '## 자료실·도구', *[line(p) for p in lib],
         '',
         '## 스스로몰 (공정별 자재 키트)', *[line(p) for p in shop],
+        '',
+        '## 스스로하우스 (집 셀프 수리, 단계별 그림 가이드)', *[line(p) for p in house],
         '',
         '## Optional',
         f'- [사이트맵]({SITE}/sitemap.xml)',
